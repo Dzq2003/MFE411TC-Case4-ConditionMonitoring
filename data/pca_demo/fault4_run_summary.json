@@ -1,0 +1,57 @@
+{
+  "dataset_version": "pca_demo_EN notebook, 23 November 2026 execution",
+  "training_samples": 500,
+  "normal_calibration_samples": 960,
+  "fault_training_samples": 480,
+  "fault_test_samples": 960,
+  "features": 52,
+  "fault_onset_sample": 161,
+  "pca_components": 36,
+  "residual_components": 16,
+  "variance_explained": 0.9559,
+  "t2_threshold": 70.8250,
+  "q_threshold": 12.2581,
+  "fdr": 0.9988,
+  "far": 0.0250,
+  "detection_delay_samples": 1,
+  "first_alarm_sample": 161,
+  "peak_q_sample": 665,
+  "peak_q_value": 55.22,
+  "top_contributors": [
+    {
+      "variable_id": "XMV_10",
+      "name": "Reactor cooling-water flow",
+      "score": 22.304,
+      "direction": "increase",
+      "timing": "immediate control response"
+    },
+    {
+      "variable_id": "XMEAS_9",
+      "name": "Reactor temperature",
+      "score": 22.058,
+      "direction": "small change under control",
+      "timing": "immediate process response"
+    },
+    {
+      "variable_id": "XMEAS_33",
+      "name": "Purge gas analysis component E",
+      "score": 1.274,
+      "direction": "increase",
+      "timing": "downstream response"
+    },
+    {
+      "variable_id": "XMEAS_4",
+      "name": "Reactor feed flow",
+      "score": 0.967,
+      "direction": "change",
+      "timing": "feed-side interaction"
+    },
+    {
+      "variable_id": "XMEAS_25",
+      "name": "Product separator temperature",
+      "score": 0.852,
+      "direction": "change",
+      "timing": "separation-side response"
+    }
+  ]
+}

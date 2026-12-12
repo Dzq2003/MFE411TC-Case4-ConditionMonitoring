@@ -1,0 +1,95 @@
+[
+  {
+    "id": "Q01",
+    "split": "development",
+    "query": "What are the main process units and manipulated variables in the Tennessee Eastman process?",
+    "relevant_docs": ["01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf"]
+  },
+  {
+    "id": "Q02",
+    "split": "development",
+    "query": "Why did the Tennessee Eastman simulator need revision for reproducibility?",
+    "relevant_docs": ["01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf"]
+  },
+  {
+    "id": "Q03",
+    "split": "development",
+    "query": "Where can I find an extended multi-mode Tennessee Eastman dataset with repeated simulations?",
+    "relevant_docs": ["01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf"]
+  },
+  {
+    "id": "Q04",
+    "split": "development",
+    "query": "How does PlantGraphExpert use a knowledge graph to assist chemical plant operators?",
+    "relevant_docs": ["01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf"]
+  },
+  {
+    "id": "Q05",
+    "split": "development",
+    "query": "How does an LLM coordinate fault diagnosis tools through MCP?",
+    "relevant_docs": ["01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf"]
+  },
+  {
+    "id": "Q06",
+    "split": "development",
+    "query": "How can P&ID-grounded validation make LLM process-control advice safer?",
+    "relevant_docs": ["01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf"]
+  },
+  {
+    "id": "Q07",
+    "split": "test",
+    "query": "Which fault changes reactor cooling-water inlet temperature and which variables respond?",
+    "relevant_docs": [
+      "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf",
+      "04_RAG_KG_materials/example_fault_cases.md"
+    ]
+  },
+  {
+    "id": "Q08",
+    "split": "test",
+    "query": "How should a condenser cooling-water disturbance be investigated when the control loop compensates?",
+    "relevant_docs": [
+      "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf",
+      "02_reading_guides/te_notes.md",
+      "04_RAG_KG_materials/example_fault_cases.md"
+    ]
+  },
+  {
+    "id": "Q09",
+    "split": "test",
+    "query": "What should the structured event contain before document retrieval?",
+    "relevant_docs": [
+      "04_RAG_KG_materials/monitoring_to_rag_interface.md",
+      "03_course_projects/project_3_monitoring_plus_rag.md",
+      "00_README.md"
+    ]
+  },
+  {
+    "id": "Q10",
+    "split": "test",
+    "query": "How should industrial RAG systems be evaluated for fault diagnosis and maintenance assistance?",
+    "relevant_docs": [
+      "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf",
+      "05_templates/evaluation_protocol.md"
+    ]
+  },
+  {
+    "id": "Q11",
+    "split": "test",
+    "query": "Compare PCA, DPCA, PLS, ICA and FDA for Tennessee Eastman monitoring",
+    "relevant_docs": [
+      "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+      "02_reading_guides/reading_map.md",
+      "02_reading_guides/te_notes.md"
+    ]
+  },
+  {
+    "id": "Q12",
+    "split": "test",
+    "query": "Which deep temporal models have been tested for Tennessee Eastman fault detection?",
+    "relevant_docs": [
+      "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+      "02_reading_guides/reading_map.md"
+    ]
+  }
+]

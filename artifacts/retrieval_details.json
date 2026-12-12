@@ -1,0 +1,866 @@
+[
+  {
+    "id": "Q01",
+    "mode": "bm25",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf",
+        "locator": "page 9",
+        "score": 13.549548943925828
+      },
+      {
+        "rank": 2,
+        "source": "02_reading_guides/te_notes.md",
+        "locator": "section Why TE is a strong course benchmark",
+        "score": 13.102959285728204
+      },
+      {
+        "rank": 3,
+        "source": "02_reading_guides/reading_map.md",
+        "locator": "section Tier A \u2014 Must read: understand the benchmark",
+        "score": 12.911071839949116
+      },
+      {
+        "rank": 4,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+        "locator": "page 2",
+        "score": 12.71645555728233
+      },
+      {
+        "rank": 5,
+        "source": "02_reading_guides/te_notes.md",
+        "locator": "section Core process units",
+        "score": 11.782679675190852
+      }
+    ]
+  },
+  {
+    "id": "Q01",
+    "mode": "hybrid",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf",
+        "locator": "page 9",
+        "score": 0.8
+      },
+      {
+        "rank": 2,
+        "source": "02_reading_guides/te_notes.md",
+        "locator": "section Why TE is a strong course benchmark",
+        "score": 0.7736322051725374
+      },
+      {
+        "rank": 3,
+        "source": "02_reading_guides/reading_map.md",
+        "locator": "section Tier A \u2014 Must read: understand the benchmark",
+        "score": 0.7623026799419512
+      },
+      {
+        "rank": 4,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+        "locator": "page 2",
+        "score": 0.7508120372070708
+      },
+      {
+        "rank": 5,
+        "source": "02_reading_guides/te_notes.md",
+        "locator": "section Core process units",
+        "score": 0.6956795225554987
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "mode": "bm25",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "02_reading_guides/reading_map.md",
+        "locator": "section Tier A \u2014 Must read: understand the benchmark",
+        "score": 13.732717006764595
+      },
+      {
+        "rank": 2,
+        "source": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf",
+        "locator": "page 1",
+        "score": 12.157921087251516
+      },
+      {
+        "rank": 3,
+        "source": "02_reading_guides/te_notes.md",
+        "locator": "section Why TE is a strong course benchmark",
+        "score": 11.084745357954304
+      },
+      {
+        "rank": 4,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf",
+        "locator": "page 10",
+        "score": 10.31139256262337
+      },
+      {
+        "rank": 5,
+        "source": "00_README.md",
+        "locator": "section 01_core_TE_papers",
+        "score": 10.18727442759024
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "mode": "hybrid",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "02_reading_guides/reading_map.md",
+        "locator": "section Tier A \u2014 Must read: understand the benchmark",
+        "score": 0.8
+      },
+      {
+        "rank": 2,
+        "source": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf",
+        "locator": "page 1",
+        "score": 0.7082601982557509
+      },
+      {
+        "rank": 3,
+        "source": "02_reading_guides/te_notes.md",
+        "locator": "section Why TE is a strong course benchmark",
+        "score": 0.6457423015412943
+      },
+      {
+        "rank": 4,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf",
+        "locator": "page 10",
+        "score": 0.6006906023065404
+      },
+      {
+        "rank": 5,
+        "source": "00_README.md",
+        "locator": "section 01_core_TE_papers",
+        "score": 0.5934600951914815
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "mode": "bm25",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "02_reading_guides/reading_map.md",
+        "locator": "section Tier A \u2014 Must read: understand the benchmark",
+        "score": 21.49318826279992
+      },
+      {
+        "rank": 2,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf",
+        "locator": "page 1",
+        "score": 15.781385772643693
+      },
+      {
+        "rank": 3,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+        "locator": "page 2",
+        "score": 14.87010300493704
+      },
+      {
+        "rank": 4,
+        "source": "06_datasets_and_code/datasets_and_repositories.md",
+        "locator": "section 4. Extended multi-mode dataset",
+        "score": 14.199610743873214
+      },
+      {
+        "rank": 5,
+        "source": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf",
+        "locator": "page 6",
+        "score": 13.990530987211105
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "mode": "hybrid",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "02_reading_guides/reading_map.md",
+        "locator": "section Tier A \u2014 Must read: understand the benchmark",
+        "score": 0.8
+      },
+      {
+        "rank": 2,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf",
+        "locator": "page 1",
+        "score": 0.5874004574726729
+      },
+      {
+        "rank": 3,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+        "locator": "page 2",
+        "score": 0.5534815150965383
+      },
+      {
+        "rank": 4,
+        "source": "06_datasets_and_code/datasets_and_repositories.md",
+        "locator": "section 4. Extended multi-mode dataset",
+        "score": 0.528525059018803
+      },
+      {
+        "rank": 5,
+        "source": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf",
+        "locator": "page 6",
+        "score": 0.5207428815547372
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "mode": "bm25",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "02_reading_guides/reading_map.md",
+        "locator": "section Tier D \u2014 Knowledge graph / RAG / LLM for process diagnosis",
+        "score": 17.710426120770062
+      },
+      {
+        "rank": 2,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+        "locator": "page 2",
+        "score": 17.40965178077908
+      },
+      {
+        "rank": 3,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+        "locator": "page 5",
+        "score": 16.25849593259161
+      },
+      {
+        "rank": 4,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+        "locator": "page 1",
+        "score": 15.501546872715933
+      },
+      {
+        "rank": 5,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+        "locator": "page 7",
+        "score": 14.3846006554895
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "mode": "hybrid",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+        "locator": "page 2",
+        "score": 1.3599999999999999
+      },
+      {
+        "rank": 2,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+        "locator": "page 19",
+        "score": 1.2984824414211857
+      },
+      {
+        "rank": 3,
+        "source": "02_reading_guides/reading_map.md",
+        "locator": "section Tier D \u2014 Knowledge graph / RAG / LLM for process diagnosis",
+        "score": 1.296363304262636
+      },
+      {
+        "rank": 4,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+        "locator": "page 15",
+        "score": 1.2429978913089215
+      },
+      {
+        "rank": 5,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+        "locator": "page 5",
+        "score": 1.2033129268960847
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "mode": "bm25",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf",
+        "locator": "page 3",
+        "score": 20.29165621661863
+      },
+      {
+        "rank": 2,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf",
+        "locator": "page 2",
+        "score": 19.325854645327794
+      },
+      {
+        "rank": 3,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf",
+        "locator": "page 6",
+        "score": 17.104039765625682
+      },
+      {
+        "rank": 4,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf",
+        "locator": "page 1",
+        "score": 16.682656199794856
+      },
+      {
+        "rank": 5,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf",
+        "locator": "page 4",
+        "score": 14.677063413410968
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "mode": "hybrid",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf",
+        "locator": "page 3",
+        "score": 1.1
+      },
+      {
+        "rank": 2,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf",
+        "locator": "page 2",
+        "score": 1.0619232038634736
+      },
+      {
+        "rank": 3,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf",
+        "locator": "page 6",
+        "score": 0.9743279930641708
+      },
+      {
+        "rank": 4,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf",
+        "locator": "page 1",
+        "score": 0.9577149157940871
+      },
+      {
+        "rank": 5,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf",
+        "locator": "page 4",
+        "score": 0.8786442765136392
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "mode": "bm25",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "02_reading_guides/reading_map.md",
+        "locator": "section Tier D \u2014 Knowledge graph / RAG / LLM for process diagnosis",
+        "score": 10.827246574374517
+      },
+      {
+        "rank": 2,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+        "locator": "page 3",
+        "score": 9.6943502715749
+      },
+      {
+        "rank": 3,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+        "locator": "page 9",
+        "score": 8.881402928161245
+      },
+      {
+        "rank": 4,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+        "locator": "page 7",
+        "score": 8.776902685374386
+      },
+      {
+        "rank": 5,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+        "locator": "page 14",
+        "score": 8.647787941870574
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "mode": "hybrid",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "02_reading_guides/reading_map.md",
+        "locator": "section Tier D \u2014 Knowledge graph / RAG / LLM for process diagnosis",
+        "score": 1.5
+      },
+      {
+        "rank": 2,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+        "locator": "page 3",
+        "score": 1.4162929341255859
+      },
+      {
+        "rank": 3,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+        "locator": "page 9",
+        "score": 1.35622615073209
+      },
+      {
+        "rank": 4,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+        "locator": "page 7",
+        "score": 1.3485048714894663
+      },
+      {
+        "rank": 5,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+        "locator": "page 14",
+        "score": 1.3389648841904316
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "mode": "bm25",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "02_reading_guides/te_notes.md",
+        "locator": "section Recommended fault subset for the first course iteration",
+        "score": 17.33653730784375
+      },
+      {
+        "rank": 2,
+        "source": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf",
+        "locator": "page 6",
+        "score": 15.813528658742912
+      },
+      {
+        "rank": 3,
+        "source": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf",
+        "locator": "page 4",
+        "score": 13.961111750715338
+      },
+      {
+        "rank": 4,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+        "locator": "page 3",
+        "score": 13.777169976299813
+      },
+      {
+        "rank": 5,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf",
+        "locator": "page 4",
+        "score": 13.590616136456024
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "mode": "hybrid",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf",
+        "locator": "page 6",
+        "score": 0.8600000000000001
+      },
+      {
+        "rank": 2,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf",
+        "locator": "page 4",
+        "score": 0.8408167002757942
+      },
+      {
+        "rank": 3,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+        "locator": "page 6",
+        "score": 0.7958939594991894
+      },
+      {
+        "rank": 4,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+        "locator": "page 3",
+        "score": 0.7725754553509265
+      },
+      {
+        "rank": 5,
+        "source": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf",
+        "locator": "page 4",
+        "score": 0.7489580423463389
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "mode": "bm25",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "02_reading_guides/te_notes.md",
+        "locator": "section Recommended fault subset for the first course iteration",
+        "score": 18.358855143380186
+      },
+      {
+        "rank": 2,
+        "source": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf",
+        "locator": "page 3",
+        "score": 9.314944951667197
+      },
+      {
+        "rank": 3,
+        "source": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf",
+        "locator": "page 6",
+        "score": 8.953640280526434
+      },
+      {
+        "rank": 4,
+        "source": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf",
+        "locator": "page 10",
+        "score": 8.877869169949893
+      },
+      {
+        "rank": 5,
+        "source": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf",
+        "locator": "page 2",
+        "score": 7.637849795325964
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "mode": "hybrid",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf",
+        "locator": "page 6",
+        "score": 0.8600000000000001
+      },
+      {
+        "rank": 2,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+        "locator": "page 6",
+        "score": 0.8189600440577993
+      },
+      {
+        "rank": 3,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf",
+        "locator": "page 4",
+        "score": 0.815199424610173
+      },
+      {
+        "rank": 4,
+        "source": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf",
+        "locator": "page 4",
+        "score": 0.7723924426545521
+      },
+      {
+        "rank": 5,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+        "locator": "page 3",
+        "score": 0.7241218974941828
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "mode": "bm25",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "03_course_projects/project_3_monitoring_plus_rag.md",
+        "locator": "section Important ablation",
+        "score": 11.643215529543422
+      },
+      {
+        "rank": 2,
+        "source": "00_README.md",
+        "locator": "section 2. Recommended common project architecture",
+        "score": 10.44625311625832
+      },
+      {
+        "rank": 3,
+        "source": "05_templates/evaluation_protocol.md",
+        "locator": "section E. Required ablations for RAG projects",
+        "score": 10.236701127221568
+      },
+      {
+        "rank": 4,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf",
+        "locator": "page 2",
+        "score": 9.805240654604836
+      },
+      {
+        "rank": 5,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf",
+        "locator": "page 5",
+        "score": 9.014813945936528
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "mode": "hybrid",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "00_README.md",
+        "locator": "section 2. Recommended common project architecture",
+        "score": 1.417757261454248
+      },
+      {
+        "rank": 2,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf",
+        "locator": "page 2",
+        "score": 1.373713589152418
+      },
+      {
+        "rank": 3,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf",
+        "locator": "page 5",
+        "score": 1.3194037324525958
+      },
+      {
+        "rank": 4,
+        "source": "03_course_projects/project_3_monitoring_plus_rag.md",
+        "locator": "section Important ablation",
+        "score": 1.2000000000000002
+      },
+      {
+        "rank": 5,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf",
+        "locator": "page 6",
+        "score": 1.1899527253166122
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "mode": "bm25",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf",
+        "locator": "page 1",
+        "score": 20.231849775593915
+      },
+      {
+        "rank": 2,
+        "source": "02_reading_guides/reading_map.md",
+        "locator": "section Tier D \u2014 Knowledge graph / RAG / LLM for process diagnosis",
+        "score": 18.96224253669368
+      },
+      {
+        "rank": 3,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf",
+        "locator": "page 2",
+        "score": 12.803871597655421
+      },
+      {
+        "rank": 4,
+        "source": "05_templates/project_report_template.md",
+        "locator": "section Suggested Final Report Structure",
+        "score": 12.04391695443647
+      },
+      {
+        "rank": 5,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf",
+        "locator": "page 5",
+        "score": 11.221653769917275
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "mode": "hybrid",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf",
+        "locator": "page 1",
+        "score": 1.5000000000000002
+      },
+      {
+        "rank": 2,
+        "source": "02_reading_guides/reading_map.md",
+        "locator": "section Tier D \u2014 Knowledge graph / RAG / LLM for process diagnosis",
+        "score": 1.4497976802721504
+      },
+      {
+        "rank": 3,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf",
+        "locator": "page 2",
+        "score": 1.206285752006759
+      },
+      {
+        "rank": 4,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf",
+        "locator": "page 5",
+        "score": 1.1437223049551972
+      },
+      {
+        "rank": 5,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf",
+        "locator": "page 6",
+        "score": 1.0900236442415108
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "mode": "bm25",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+        "locator": "page 7",
+        "score": 25.84434369520605
+      },
+      {
+        "rank": 2,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+        "locator": "page 9",
+        "score": 24.781797210296652
+      },
+      {
+        "rank": 3,
+        "source": "02_reading_guides/reading_map.md",
+        "locator": "section Tier B \u2014 Classical process monitoring baseline",
+        "score": 24.07091215417954
+      },
+      {
+        "rank": 4,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+        "locator": "page 5",
+        "score": 20.953583247724843
+      },
+      {
+        "rank": 5,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+        "locator": "page 13",
+        "score": 18.061272175658768
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "mode": "hybrid",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+        "locator": "page 7",
+        "score": 1.1
+      },
+      {
+        "rank": 2,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+        "locator": "page 9",
+        "score": 1.0671093529031968
+      },
+      {
+        "rank": 3,
+        "source": "02_reading_guides/reading_map.md",
+        "locator": "section Tier B \u2014 Classical process monitoring baseline",
+        "score": 1.0451042266906405
+      },
+      {
+        "rank": 4,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+        "locator": "page 5",
+        "score": 0.9486087167030391
+      },
+      {
+        "rank": 5,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+        "locator": "page 13",
+        "score": 0.8590785322672834
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "mode": "bm25",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+        "locator": "page 1",
+        "score": 19.682799659105573
+      },
+      {
+        "rank": 2,
+        "source": "02_reading_guides/reading_map.md",
+        "locator": "section Tier C \u2014 Deep temporal and graph monitoring",
+        "score": 17.695268767336344
+      },
+      {
+        "rank": 3,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+        "locator": "page 2",
+        "score": 16.47445631244169
+      },
+      {
+        "rank": 4,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+        "locator": "page 14",
+        "score": 15.803230376124032
+      },
+      {
+        "rank": 5,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+        "locator": "page 11",
+        "score": 15.373729040591263
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "mode": "hybrid",
+    "hits": [
+      {
+        "rank": 1,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+        "locator": "page 1",
+        "score": 1.2000000000000002
+      },
+      {
+        "rank": 2,
+        "source": "02_reading_guides/reading_map.md",
+        "locator": "section Tier C \u2014 Deep temporal and graph monitoring",
+        "score": 1.1192175533484225
+      },
+      {
+        "rank": 3,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+        "locator": "page 2",
+        "score": 1.0695980896120272
+      },
+      {
+        "rank": 4,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+        "locator": "page 14",
+        "score": 1.0423163635184678
+      },
+      {
+        "rank": 5,
+        "source": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+        "locator": "page 11",
+        "score": 1.0248594430408333
+      }
+    ]
+  }
+]

@@ -1,0 +1,3227 @@
+[
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf::p1",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf",
+    "source_title": "1-s2.0-S0098135421000594-main",
+    "source_type": "pdf",
+    "locator": "page 1",
+    "concepts": [
+      "process",
+      "simulation",
+      "dataset",
+      "monitoring",
+      "diagnosis",
+      "deep_learning",
+      "rag",
+      "operator_support",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf::p2",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf",
+    "source_title": "1-s2.0-S0098135421000594-main",
+    "source_type": "pdf",
+    "locator": "page 2",
+    "concepts": [
+      "process",
+      "simulation",
+      "dataset",
+      "monitoring",
+      "diagnosis",
+      "deep_learning",
+      "rag",
+      "knowledge_graph",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": [
+      "IDV(21)"
+    ]
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf::p3",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf",
+    "source_title": "1-s2.0-S0098135421000594-main",
+    "source_type": "pdf",
+    "locator": "page 3",
+    "concepts": [
+      "process",
+      "simulation",
+      "dataset",
+      "monitoring",
+      "rag",
+      "operator_support",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf::p4",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf",
+    "source_title": "1-s2.0-S0098135421000594-main",
+    "source_type": "pdf",
+    "locator": "page 4",
+    "concepts": [
+      "process",
+      "simulation",
+      "safety"
+    ],
+    "variables": [],
+    "fault_ids": [
+      "IDV(1)",
+      "IDV(10)",
+      "IDV(11)",
+      "IDV(12)",
+      "IDV(13)",
+      "IDV(14)",
+      "IDV(15)",
+      "IDV(16)",
+      "IDV(17)",
+      "IDV(18)",
+      "IDV(19)",
+      "IDV(2)",
+      "IDV(20)",
+      "IDV(21)",
+      "IDV(22)",
+      "IDV(23)",
+      "IDV(24)",
+      "IDV(25)",
+      "IDV(26)",
+      "IDV(27)",
+      "IDV(28)",
+      "IDV(3)",
+      "IDV(4)",
+      "IDV(5)",
+      "IDV(6)",
+      "IDV(7)",
+      "IDV(8)",
+      "IDV(9)"
+    ]
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf::p5",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf",
+    "source_title": "1-s2.0-S0098135421000594-main",
+    "source_type": "pdf",
+    "locator": "page 5",
+    "concepts": [
+      "process",
+      "simulation",
+      "dataset",
+      "monitoring",
+      "operator_support"
+    ],
+    "variables": [],
+    "fault_ids": [
+      "IDV(2)"
+    ]
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf::p6",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf",
+    "source_title": "1-s2.0-S0098135421000594-main",
+    "source_type": "pdf",
+    "locator": "page 6",
+    "concepts": [
+      "process",
+      "simulation",
+      "dataset",
+      "monitoring",
+      "rag"
+    ],
+    "variables": [],
+    "fault_ids": [
+      "IDV(8)"
+    ]
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf::p7",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf",
+    "source_title": "1-s2.0-S0098135421000594-main",
+    "source_type": "pdf",
+    "locator": "page 7",
+    "concepts": [
+      "process",
+      "simulation",
+      "dataset",
+      "monitoring",
+      "rag",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": [
+      "IDV(10)",
+      "IDV(11)",
+      "IDV(12)",
+      "IDV(13)",
+      "IDV(16)",
+      "IDV(17)",
+      "IDV(18)",
+      "IDV(20)",
+      "IDV(21)",
+      "IDV(22)",
+      "IDV(23)",
+      "IDV(24)",
+      "IDV(25)",
+      "IDV(26)",
+      "IDV(27)",
+      "IDV(28)",
+      "IDV(8)",
+      "IDV(9)"
+    ]
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf::p8",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf",
+    "source_title": "1-s2.0-S0098135421000594-main",
+    "source_type": "pdf",
+    "locator": "page 8",
+    "concepts": [
+      "simulation",
+      "dataset",
+      "monitoring",
+      "rag",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf::p9",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf",
+    "source_title": "1-s2.0-S0098135421000594-main",
+    "source_type": "pdf",
+    "locator": "page 9",
+    "concepts": [
+      "simulation",
+      "dataset",
+      "monitoring"
+    ],
+    "variables": [],
+    "fault_ids": [
+      "IDV(1)",
+      "IDV(10)",
+      "IDV(11)",
+      "IDV(12)",
+      "IDV(13)",
+      "IDV(14)",
+      "IDV(15)",
+      "IDV(16)",
+      "IDV(17)",
+      "IDV(18)",
+      "IDV(19)",
+      "IDV(2)",
+      "IDV(20)",
+      "IDV(21)",
+      "IDV(22)",
+      "IDV(23)",
+      "IDV(24)",
+      "IDV(25)",
+      "IDV(26)",
+      "IDV(27)",
+      "IDV(28)",
+      "IDV(3)",
+      "IDV(4)",
+      "IDV(5)",
+      "IDV(6)",
+      "IDV(7)",
+      "IDV(8)",
+      "IDV(9)"
+    ]
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf::p10",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf",
+    "source_title": "1-s2.0-S0098135421000594-main",
+    "source_type": "pdf",
+    "locator": "page 10",
+    "concepts": [
+      "process",
+      "simulation",
+      "dataset",
+      "monitoring",
+      "diagnosis",
+      "rag",
+      "knowledge_graph",
+      "safety",
+      "operator_support",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf::p11",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0098135421000594-main.pdf",
+    "source_title": "1-s2.0-S0098135421000594-main",
+    "source_type": "pdf",
+    "locator": "page 11",
+    "concepts": [
+      "monitoring",
+      "diagnosis",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf::p1",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+    "source_title": "1-s2.0-S0959152412001503-main",
+    "source_type": "pdf",
+    "locator": "page 1",
+    "concepts": [
+      "process",
+      "monitoring",
+      "diagnosis",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf::p2",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+    "source_title": "1-s2.0-S0959152412001503-main",
+    "source_type": "pdf",
+    "locator": "page 2",
+    "concepts": [
+      "monitoring",
+      "diagnosis",
+      "deep_learning",
+      "safety"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf::p3",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+    "source_title": "1-s2.0-S0959152412001503-main",
+    "source_type": "pdf",
+    "locator": "page 3",
+    "concepts": [
+      "monitoring"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf::p4",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+    "source_title": "1-s2.0-S0959152412001503-main",
+    "source_type": "pdf",
+    "locator": "page 4",
+    "concepts": [
+      "monitoring",
+      "diagnosis"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf::p5",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+    "source_title": "1-s2.0-S0959152412001503-main",
+    "source_type": "pdf",
+    "locator": "page 5",
+    "concepts": [
+      "process",
+      "simulation",
+      "monitoring",
+      "safety",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf::p6",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+    "source_title": "1-s2.0-S0959152412001503-main",
+    "source_type": "pdf",
+    "locator": "page 6",
+    "concepts": [
+      "process",
+      "simulation",
+      "dataset",
+      "monitoring"
+    ],
+    "variables": [],
+    "fault_ids": [
+      "IDV(1)",
+      "IDV(10)",
+      "IDV(11)",
+      "IDV(12)",
+      "IDV(13)",
+      "IDV(14)",
+      "IDV(15)",
+      "IDV(16)",
+      "IDV(17)",
+      "IDV(18)",
+      "IDV(19)",
+      "IDV(2)",
+      "IDV(20)",
+      "IDV(21)",
+      "IDV(3)",
+      "IDV(4)",
+      "IDV(5)",
+      "IDV(6)",
+      "IDV(7)",
+      "IDV(8)",
+      "IDV(9)"
+    ]
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf::p7",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+    "source_title": "1-s2.0-S0959152412001503-main",
+    "source_type": "pdf",
+    "locator": "page 7",
+    "concepts": [
+      "simulation",
+      "monitoring",
+      "safety"
+    ],
+    "variables": [
+      "XMEAS_1",
+      "XMEAS_35",
+      "XMV_1"
+    ],
+    "fault_ids": [
+      "IDV(1)",
+      "IDV(10)",
+      "IDV(12)",
+      "IDV(14)",
+      "IDV(15)",
+      "IDV(16)",
+      "IDV(17)",
+      "IDV(19)",
+      "IDV(3)",
+      "IDV(4)",
+      "IDV(5)",
+      "IDV(9)"
+    ]
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf::p8",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+    "source_title": "1-s2.0-S0959152412001503-main",
+    "source_type": "pdf",
+    "locator": "page 8",
+    "concepts": [
+      "monitoring"
+    ],
+    "variables": [],
+    "fault_ids": [
+      "IDV(14)",
+      "IDV(16)",
+      "IDV(4)",
+      "IDV(6)",
+      "IDV(7)"
+    ]
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf::p9",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+    "source_title": "1-s2.0-S0959152412001503-main",
+    "source_type": "pdf",
+    "locator": "page 9",
+    "concepts": [
+      "simulation",
+      "monitoring",
+      "diagnosis",
+      "safety"
+    ],
+    "variables": [],
+    "fault_ids": [
+      "IDV(16)",
+      "IDV(19)",
+      "IDV(5)"
+    ]
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf::p10",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+    "source_title": "1-s2.0-S0959152412001503-main",
+    "source_type": "pdf",
+    "locator": "page 10",
+    "concepts": [
+      "monitoring"
+    ],
+    "variables": [],
+    "fault_ids": [
+      "IDV(1)",
+      "IDV(14)",
+      "IDV(19)",
+      "IDV(2)",
+      "IDV(4)",
+      "IDV(6)",
+      "IDV(7)",
+      "IDV(8)"
+    ]
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf::p11",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+    "source_title": "1-s2.0-S0959152412001503-main",
+    "source_type": "pdf",
+    "locator": "page 11",
+    "concepts": [
+      "simulation",
+      "monitoring",
+      "safety"
+    ],
+    "variables": [],
+    "fault_ids": [
+      "IDV(19)",
+      "IDV(21)"
+    ]
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf::p12",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+    "source_title": "1-s2.0-S0959152412001503-main",
+    "source_type": "pdf",
+    "locator": "page 12",
+    "concepts": [
+      "simulation",
+      "monitoring"
+    ],
+    "variables": [],
+    "fault_ids": [
+      "IDV(0)",
+      "IDV(10)",
+      "IDV(19)",
+      "IDV(8)",
+      "IDV(9)"
+    ]
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf::p13",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+    "source_title": "1-s2.0-S0959152412001503-main",
+    "source_type": "pdf",
+    "locator": "page 13",
+    "concepts": [
+      "process",
+      "simulation",
+      "monitoring",
+      "diagnosis",
+      "safety",
+      "evaluation"
+    ],
+    "variables": [
+      "XMEAS_1",
+      "XMEAS_10",
+      "XMEAS_11",
+      "XMEAS_12",
+      "XMEAS_13",
+      "XMEAS_14",
+      "XMEAS_15",
+      "XMEAS_16",
+      "XMEAS_17",
+      "XMEAS_18",
+      "XMEAS_19",
+      "XMEAS_2",
+      "XMEAS_20",
+      "XMEAS_21",
+      "XMEAS_22",
+      "XMEAS_3",
+      "XMEAS_4",
+      "XMEAS_5",
+      "XMEAS_6",
+      "XMEAS_7",
+      "XMEAS_8",
+      "XMEAS_9"
+    ],
+    "fault_ids": [
+      "IDV(0)",
+      "IDV(1)",
+      "IDV(10)",
+      "IDV(11)",
+      "IDV(12)",
+      "IDV(13)",
+      "IDV(14)",
+      "IDV(15)",
+      "IDV(16)",
+      "IDV(17)",
+      "IDV(18)",
+      "IDV(19)",
+      "IDV(2)",
+      "IDV(20)",
+      "IDV(3)",
+      "IDV(4)",
+      "IDV(5)",
+      "IDV(6)",
+      "IDV(7)",
+      "IDV(8)",
+      "IDV(9)"
+    ]
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf::p14",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+    "source_title": "1-s2.0-S0959152412001503-main",
+    "source_type": "pdf",
+    "locator": "page 14",
+    "concepts": [
+      "process",
+      "simulation",
+      "monitoring",
+      "diagnosis",
+      "deep_learning",
+      "safety",
+      "evaluation"
+    ],
+    "variables": [
+      "XMEAS_23",
+      "XMEAS_24",
+      "XMEAS_25",
+      "XMEAS_26",
+      "XMEAS_27",
+      "XMEAS_28",
+      "XMEAS_29",
+      "XMEAS_30",
+      "XMEAS_31",
+      "XMEAS_32",
+      "XMEAS_33",
+      "XMEAS_34",
+      "XMEAS_35",
+      "XMEAS_36",
+      "XMEAS_37",
+      "XMEAS_38",
+      "XMEAS_39",
+      "XMEAS_40",
+      "XMEAS_41",
+      "XMV_1",
+      "XMV_10",
+      "XMV_11",
+      "XMV_12",
+      "XMV_2",
+      "XMV_3",
+      "XMV_4",
+      "XMV_5",
+      "XMV_6",
+      "XMV_7",
+      "XMV_8",
+      "XMV_9"
+    ],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf::p15",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S0959152412001503-main.pdf",
+    "source_title": "1-s2.0-S0959152412001503-main",
+    "source_type": "pdf",
+    "locator": "page 15",
+    "concepts": [
+      "monitoring",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf::p1",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+    "source_title": "1-s2.0-S2452414X21000145-main",
+    "source_type": "pdf",
+    "locator": "page 1",
+    "concepts": [
+      "process",
+      "simulation",
+      "dataset",
+      "monitoring",
+      "deep_learning",
+      "operator_support",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf::p2",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+    "source_title": "1-s2.0-S2452414X21000145-main",
+    "source_type": "pdf",
+    "locator": "page 2",
+    "concepts": [
+      "process",
+      "simulation",
+      "dataset",
+      "monitoring",
+      "deep_learning",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf::p3",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+    "source_title": "1-s2.0-S2452414X21000145-main",
+    "source_type": "pdf",
+    "locator": "page 3",
+    "concepts": [
+      "process",
+      "simulation",
+      "dataset",
+      "monitoring",
+      "diagnosis",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf::p4",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+    "source_title": "1-s2.0-S2452414X21000145-main",
+    "source_type": "pdf",
+    "locator": "page 4",
+    "concepts": [
+      "simulation",
+      "monitoring",
+      "diagnosis",
+      "deep_learning",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf::p5",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+    "source_title": "1-s2.0-S2452414X21000145-main",
+    "source_type": "pdf",
+    "locator": "page 5",
+    "concepts": [
+      "dataset",
+      "monitoring",
+      "diagnosis",
+      "deep_learning",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf::p6",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+    "source_title": "1-s2.0-S2452414X21000145-main",
+    "source_type": "pdf",
+    "locator": "page 6",
+    "concepts": [
+      "dataset",
+      "diagnosis",
+      "deep_learning",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf::p7",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+    "source_title": "1-s2.0-S2452414X21000145-main",
+    "source_type": "pdf",
+    "locator": "page 7",
+    "concepts": [
+      "simulation",
+      "monitoring",
+      "diagnosis",
+      "deep_learning",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf::p8",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+    "source_title": "1-s2.0-S2452414X21000145-main",
+    "source_type": "pdf",
+    "locator": "page 8",
+    "concepts": [
+      "simulation",
+      "dataset",
+      "monitoring",
+      "deep_learning",
+      "rag",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf::p9",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+    "source_title": "1-s2.0-S2452414X21000145-main",
+    "source_type": "pdf",
+    "locator": "page 9",
+    "concepts": [
+      "deep_learning",
+      "rag"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf::p10",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+    "source_title": "1-s2.0-S2452414X21000145-main",
+    "source_type": "pdf",
+    "locator": "page 10",
+    "concepts": [
+      "deep_learning"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf::p11",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+    "source_title": "1-s2.0-S2452414X21000145-main",
+    "source_type": "pdf",
+    "locator": "page 11",
+    "concepts": [
+      "dataset",
+      "monitoring",
+      "diagnosis",
+      "deep_learning",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf::p12",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+    "source_title": "1-s2.0-S2452414X21000145-main",
+    "source_type": "pdf",
+    "locator": "page 12",
+    "concepts": [
+      "dataset",
+      "monitoring",
+      "deep_learning",
+      "safety",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf::p13",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+    "source_title": "1-s2.0-S2452414X21000145-main",
+    "source_type": "pdf",
+    "locator": "page 13",
+    "concepts": [
+      "process",
+      "dataset",
+      "monitoring",
+      "diagnosis",
+      "deep_learning",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf::p14",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+    "source_title": "1-s2.0-S2452414X21000145-main",
+    "source_type": "pdf",
+    "locator": "page 14",
+    "concepts": [
+      "process",
+      "simulation",
+      "dataset",
+      "monitoring",
+      "diagnosis",
+      "deep_learning",
+      "knowledge_graph",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf::p15",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/1-s2.0-S2452414X21000145-main.pdf",
+    "source_title": "1-s2.0-S2452414X21000145-main",
+    "source_type": "pdf",
+    "locator": "page 15",
+    "concepts": [
+      "deep_learning"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf::p1",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf",
+    "source_title": "Guided_Operations_Maintenance_RAG_2026",
+    "source_type": "pdf",
+    "locator": "page 1",
+    "concepts": [
+      "monitoring",
+      "diagnosis",
+      "rag",
+      "llm",
+      "safety",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf::p2",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf",
+    "source_title": "Guided_Operations_Maintenance_RAG_2026",
+    "source_type": "pdf",
+    "locator": "page 2",
+    "concepts": [
+      "dataset",
+      "monitoring",
+      "rag",
+      "knowledge_graph",
+      "llm",
+      "safety",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf::p3",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf",
+    "source_title": "Guided_Operations_Maintenance_RAG_2026",
+    "source_type": "pdf",
+    "locator": "page 3",
+    "concepts": [
+      "dataset",
+      "monitoring",
+      "rag",
+      "llm",
+      "safety",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf::p4",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf",
+    "source_title": "Guided_Operations_Maintenance_RAG_2026",
+    "source_type": "pdf",
+    "locator": "page 4",
+    "concepts": [
+      "dataset",
+      "monitoring",
+      "rag",
+      "safety",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf::p5",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf",
+    "source_title": "Guided_Operations_Maintenance_RAG_2026",
+    "source_type": "pdf",
+    "locator": "page 5",
+    "concepts": [
+      "monitoring",
+      "diagnosis",
+      "deep_learning",
+      "rag",
+      "llm",
+      "safety",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf::p6",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Guided_Operations_Maintenance_RAG_2026.pdf",
+    "source_title": "Guided_Operations_Maintenance_RAG_2026",
+    "source_type": "pdf",
+    "locator": "page 6",
+    "concepts": [
+      "dataset",
+      "monitoring",
+      "deep_learning",
+      "rag",
+      "llm",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p1",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 1",
+    "concepts": [
+      "knowledge_graph",
+      "operator_support"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p2",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 2",
+    "concepts": [
+      "process",
+      "monitoring",
+      "diagnosis",
+      "knowledge_graph",
+      "safety",
+      "operator_support",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p3",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 3",
+    "concepts": [
+      "diagnosis",
+      "knowledge_graph",
+      "operator_support",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p4",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 4",
+    "concepts": [
+      "monitoring",
+      "diagnosis",
+      "rag",
+      "safety",
+      "operator_support",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p5",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 5",
+    "concepts": [
+      "process",
+      "monitoring",
+      "diagnosis",
+      "knowledge_graph",
+      "safety",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p6",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 6",
+    "concepts": [
+      "monitoring",
+      "safety",
+      "operator_support"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p7",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 7",
+    "concepts": [
+      "process",
+      "monitoring",
+      "diagnosis",
+      "knowledge_graph",
+      "operator_support",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p8",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 8",
+    "concepts": [
+      "process",
+      "monitoring",
+      "deep_learning",
+      "knowledge_graph"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p9",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 9",
+    "concepts": [
+      "process",
+      "monitoring",
+      "knowledge_graph"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p10",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 10",
+    "concepts": [
+      "monitoring",
+      "deep_learning",
+      "knowledge_graph",
+      "safety"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p11",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 11",
+    "concepts": [
+      "monitoring",
+      "knowledge_graph",
+      "operator_support"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p12",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 12",
+    "concepts": [
+      "process",
+      "monitoring",
+      "rag",
+      "knowledge_graph",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p13",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 13",
+    "concepts": [
+      "process",
+      "monitoring",
+      "knowledge_graph"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p14",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 14",
+    "concepts": [
+      "monitoring",
+      "rag",
+      "knowledge_graph",
+      "safety",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p15",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 15",
+    "concepts": [
+      "knowledge_graph",
+      "safety",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p16",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 16",
+    "concepts": [
+      "monitoring",
+      "knowledge_graph",
+      "safety",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p17",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 17",
+    "concepts": [
+      "monitoring",
+      "knowledge_graph",
+      "safety",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p18",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 18",
+    "concepts": [
+      "monitoring",
+      "diagnosis",
+      "knowledge_graph",
+      "safety",
+      "operator_support"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p19",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 19",
+    "concepts": [
+      "process",
+      "monitoring",
+      "diagnosis",
+      "rag",
+      "knowledge_graph",
+      "safety",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p20",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 20",
+    "concepts": [
+      "simulation",
+      "diagnosis",
+      "knowledge_graph",
+      "safety",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p21",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 21",
+    "concepts": [
+      "process",
+      "simulation",
+      "dataset",
+      "monitoring",
+      "diagnosis",
+      "knowledge_graph",
+      "operator_support",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p22",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 22",
+    "concepts": [
+      "process",
+      "diagnosis",
+      "knowledge_graph"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p25",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 25",
+    "concepts": [],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p27",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 27",
+    "concepts": [
+      "knowledge_graph"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p29",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 29",
+    "concepts": [
+      "knowledge_graph"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p30",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 30",
+    "concepts": [
+      "monitoring"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p33",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 33",
+    "concepts": [
+      "safety"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p34",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 34",
+    "concepts": [],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf::p35",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Hamedi_Urbas_2026_PlantGraphExpert.pdf",
+    "source_title": "Hamedi_Urbas_2026_PlantGraphExpert",
+    "source_type": "pdf",
+    "locator": "page 35",
+    "concepts": [
+      "knowledge_graph"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf::p1",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf",
+    "source_title": "Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis",
+    "source_type": "pdf",
+    "locator": "page 1",
+    "concepts": [
+      "process",
+      "monitoring",
+      "diagnosis",
+      "deep_learning",
+      "rag",
+      "llm",
+      "safety",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf::p2",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf",
+    "source_title": "Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis",
+    "source_type": "pdf",
+    "locator": "page 2",
+    "concepts": [
+      "process",
+      "simulation",
+      "dataset",
+      "diagnosis",
+      "deep_learning",
+      "llm",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf::p3",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf",
+    "source_title": "Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis",
+    "source_type": "pdf",
+    "locator": "page 3",
+    "concepts": [
+      "process",
+      "dataset",
+      "monitoring",
+      "diagnosis",
+      "deep_learning",
+      "llm",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf::p4",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf",
+    "source_title": "Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis",
+    "source_type": "pdf",
+    "locator": "page 4",
+    "concepts": [
+      "process",
+      "simulation",
+      "dataset",
+      "monitoring",
+      "diagnosis",
+      "llm",
+      "safety",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf::p5",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf",
+    "source_title": "Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis",
+    "source_type": "pdf",
+    "locator": "page 5",
+    "concepts": [
+      "monitoring",
+      "diagnosis",
+      "rag",
+      "llm",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf::p6",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf",
+    "source_title": "Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis",
+    "source_type": "pdf",
+    "locator": "page 6",
+    "concepts": [
+      "monitoring",
+      "diagnosis",
+      "rag",
+      "llm",
+      "safety",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf::p7",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis.pdf",
+    "source_title": "Liang_Sin_2026_LLM_Enhanced_Fault_Diagnosis",
+    "source_type": "pdf",
+    "locator": "page 7",
+    "concepts": [
+      "process",
+      "simulation",
+      "monitoring",
+      "diagnosis",
+      "deep_learning",
+      "rag",
+      "llm",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf::p1",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+    "source_title": "Schall_2026_Safe_LLM_Industrial_Process_Control",
+    "source_type": "pdf",
+    "locator": "page 1",
+    "concepts": [
+      "process",
+      "monitoring",
+      "deep_learning",
+      "knowledge_graph",
+      "llm",
+      "safety",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf::p2",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+    "source_title": "Schall_2026_Safe_LLM_Industrial_Process_Control",
+    "source_type": "pdf",
+    "locator": "page 2",
+    "concepts": [
+      "diagnosis",
+      "deep_learning",
+      "knowledge_graph",
+      "llm",
+      "safety",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf::p3",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+    "source_title": "Schall_2026_Safe_LLM_Industrial_Process_Control",
+    "source_type": "pdf",
+    "locator": "page 3",
+    "concepts": [
+      "monitoring",
+      "diagnosis",
+      "deep_learning",
+      "rag",
+      "knowledge_graph",
+      "llm",
+      "safety",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf::p4",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+    "source_title": "Schall_2026_Safe_LLM_Industrial_Process_Control",
+    "source_type": "pdf",
+    "locator": "page 4",
+    "concepts": [
+      "monitoring",
+      "rag",
+      "knowledge_graph",
+      "llm",
+      "safety",
+      "operator_support",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf::p5",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+    "source_title": "Schall_2026_Safe_LLM_Industrial_Process_Control",
+    "source_type": "pdf",
+    "locator": "page 5",
+    "concepts": [
+      "monitoring",
+      "knowledge_graph",
+      "safety",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf::p6",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+    "source_title": "Schall_2026_Safe_LLM_Industrial_Process_Control",
+    "source_type": "pdf",
+    "locator": "page 6",
+    "concepts": [
+      "deep_learning",
+      "knowledge_graph",
+      "llm",
+      "safety",
+      "operator_support",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf::p7",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+    "source_title": "Schall_2026_Safe_LLM_Industrial_Process_Control",
+    "source_type": "pdf",
+    "locator": "page 7",
+    "concepts": [
+      "monitoring",
+      "deep_learning",
+      "knowledge_graph",
+      "llm",
+      "safety",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf::p8",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+    "source_title": "Schall_2026_Safe_LLM_Industrial_Process_Control",
+    "source_type": "pdf",
+    "locator": "page 8",
+    "concepts": [
+      "process",
+      "monitoring",
+      "llm",
+      "safety",
+      "evaluation"
+    ],
+    "variables": [
+      "XMV_10",
+      "XMV_7",
+      "XMV_9"
+    ],
+    "fault_ids": [
+      "IDV(1)",
+      "IDV(21)",
+      "IDV(5)"
+    ]
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf::p9",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+    "source_title": "Schall_2026_Safe_LLM_Industrial_Process_Control",
+    "source_type": "pdf",
+    "locator": "page 9",
+    "concepts": [
+      "process",
+      "diagnosis",
+      "deep_learning",
+      "rag",
+      "knowledge_graph",
+      "llm",
+      "safety",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf::p10",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+    "source_title": "Schall_2026_Safe_LLM_Industrial_Process_Control",
+    "source_type": "pdf",
+    "locator": "page 10",
+    "concepts": [
+      "process",
+      "simulation",
+      "monitoring",
+      "diagnosis",
+      "llm",
+      "safety",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf::p11",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+    "source_title": "Schall_2026_Safe_LLM_Industrial_Process_Control",
+    "source_type": "pdf",
+    "locator": "page 11",
+    "concepts": [
+      "process",
+      "monitoring",
+      "llm",
+      "safety",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [
+      "XMV_9"
+    ],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf::p12",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+    "source_title": "Schall_2026_Safe_LLM_Industrial_Process_Control",
+    "source_type": "pdf",
+    "locator": "page 12",
+    "concepts": [
+      "diagnosis",
+      "deep_learning",
+      "rag",
+      "knowledge_graph",
+      "llm",
+      "safety",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf::p13",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+    "source_title": "Schall_2026_Safe_LLM_Industrial_Process_Control",
+    "source_type": "pdf",
+    "locator": "page 13",
+    "concepts": [
+      "process",
+      "monitoring",
+      "diagnosis",
+      "llm",
+      "safety",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf::p14",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+    "source_title": "Schall_2026_Safe_LLM_Industrial_Process_Control",
+    "source_type": "pdf",
+    "locator": "page 14",
+    "concepts": [
+      "process",
+      "monitoring",
+      "rag",
+      "knowledge_graph",
+      "llm",
+      "safety",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf::p15",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+    "source_title": "Schall_2026_Safe_LLM_Industrial_Process_Control",
+    "source_type": "pdf",
+    "locator": "page 15",
+    "concepts": [
+      "process",
+      "monitoring",
+      "rag",
+      "llm",
+      "safety",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf::p16",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+    "source_title": "Schall_2026_Safe_LLM_Industrial_Process_Control",
+    "source_type": "pdf",
+    "locator": "page 16",
+    "concepts": [
+      "process",
+      "simulation",
+      "monitoring",
+      "diagnosis",
+      "deep_learning",
+      "rag",
+      "knowledge_graph",
+      "llm",
+      "safety",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf::p17",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+    "source_title": "Schall_2026_Safe_LLM_Industrial_Process_Control",
+    "source_type": "pdf",
+    "locator": "page 17",
+    "concepts": [
+      "process",
+      "simulation",
+      "dataset",
+      "monitoring",
+      "rag",
+      "knowledge_graph",
+      "llm",
+      "safety",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf::p18",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+    "source_title": "Schall_2026_Safe_LLM_Industrial_Process_Control",
+    "source_type": "pdf",
+    "locator": "page 18",
+    "concepts": [
+      "process",
+      "simulation",
+      "diagnosis",
+      "deep_learning",
+      "rag",
+      "knowledge_graph",
+      "llm",
+      "safety",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf::p19",
+    "source_path": "01_core_TE_papers/Monitoring-Deep_causal_Graph-RAG/Schall_2026_Safe_LLM_Industrial_Process_Control.pdf",
+    "source_title": "Schall_2026_Safe_LLM_Industrial_Process_Control",
+    "source_type": "pdf",
+    "locator": "page 19",
+    "concepts": [
+      "deep_learning",
+      "safety",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf::p1",
+    "source_path": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf",
+    "source_title": "Bathelt_Ricker_Jelali_2015_TE_revision",
+    "source_type": "pdf",
+    "locator": "page 1",
+    "concepts": [
+      "process",
+      "simulation",
+      "monitoring",
+      "diagnosis",
+      "safety",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf::p2",
+    "source_path": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf",
+    "source_title": "Bathelt_Ricker_Jelali_2015_TE_revision",
+    "source_type": "pdf",
+    "locator": "page 2",
+    "concepts": [
+      "process",
+      "simulation",
+      "monitoring"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf::p3",
+    "source_path": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf",
+    "source_title": "Bathelt_Ricker_Jelali_2015_TE_revision",
+    "source_type": "pdf",
+    "locator": "page 3",
+    "concepts": [
+      "process",
+      "simulation",
+      "monitoring",
+      "safety"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf::p4",
+    "source_path": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf",
+    "source_title": "Bathelt_Ricker_Jelali_2015_TE_revision",
+    "source_type": "pdf",
+    "locator": "page 4",
+    "concepts": [
+      "process",
+      "simulation",
+      "monitoring",
+      "safety"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf::p5",
+    "source_path": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf",
+    "source_title": "Bathelt_Ricker_Jelali_2015_TE_revision",
+    "source_type": "pdf",
+    "locator": "page 5",
+    "concepts": [
+      "process",
+      "simulation",
+      "monitoring",
+      "safety"
+    ],
+    "variables": [],
+    "fault_ids": [
+      "IDV(1)",
+      "IDV(20)",
+      "IDV(21)",
+      "IDV(22)",
+      "IDV(23)",
+      "IDV(24)",
+      "IDV(25)",
+      "IDV(26)",
+      "IDV(27)",
+      "IDV(28)"
+    ]
+  },
+  {
+    "chunk_id": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf::p6",
+    "source_path": "01_core_TE_papers/TE Benchmark/Bathelt_Ricker_Jelali_2015_TE_revision.pdf",
+    "source_title": "Bathelt_Ricker_Jelali_2015_TE_revision",
+    "source_type": "pdf",
+    "locator": "page 6",
+    "concepts": [
+      "process",
+      "simulation",
+      "monitoring",
+      "diagnosis",
+      "rag",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf::p1",
+    "source_path": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf",
+    "source_title": "Downs_Vogel_1993_TE_original",
+    "source_type": "pdf",
+    "locator": "page 1",
+    "concepts": [
+      "process",
+      "monitoring",
+      "rag"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf::p3",
+    "source_path": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf",
+    "source_title": "Downs_Vogel_1993_TE_original",
+    "source_type": "pdf",
+    "locator": "page 3",
+    "concepts": [
+      "process"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf::p4",
+    "source_path": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf",
+    "source_title": "Downs_Vogel_1993_TE_original",
+    "source_type": "pdf",
+    "locator": "page 4",
+    "concepts": [
+      "process",
+      "monitoring"
+    ],
+    "variables": [
+      "XMV_1",
+      "XMV_10",
+      "XMV_12",
+      "XMV_4",
+      "XMV_5",
+      "XMV_6",
+      "XMV_7",
+      "XMV_8",
+      "XMV_9"
+    ],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf::p5",
+    "source_path": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf",
+    "source_title": "Downs_Vogel_1993_TE_original",
+    "source_type": "pdf",
+    "locator": "page 5",
+    "concepts": [
+      "process"
+    ],
+    "variables": [
+      "XMEAS_11",
+      "XMEAS_12",
+      "XMEAS_13",
+      "XMEAS_15",
+      "XMEAS_16",
+      "XMEAS_17",
+      "XMEAS_19",
+      "XMEAS_2",
+      "XMEAS_20",
+      "XMEAS_21",
+      "XMEAS_23",
+      "XMEAS_24",
+      "XMEAS_25",
+      "XMEAS_26",
+      "XMEAS_27",
+      "XMEAS_28",
+      "XMEAS_29",
+      "XMEAS_3",
+      "XMEAS_30",
+      "XMEAS_31",
+      "XMEAS_32",
+      "XMEAS_33",
+      "XMEAS_34",
+      "XMEAS_35",
+      "XMEAS_36",
+      "XMEAS_37",
+      "XMEAS_38",
+      "XMEAS_39",
+      "XMEAS_40",
+      "XMEAS_41",
+      "XMEAS_5",
+      "XMEAS_7",
+      "XMEAS_8"
+    ],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf::p6",
+    "source_path": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf",
+    "source_title": "Downs_Vogel_1993_TE_original",
+    "source_type": "pdf",
+    "locator": "page 6",
+    "concepts": [
+      "process",
+      "simulation",
+      "dataset",
+      "operator_support",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": [
+      "IDV(1)",
+      "IDV(10)",
+      "IDV(12)",
+      "IDV(13)",
+      "IDV(15)",
+      "IDV(16)",
+      "IDV(17)",
+      "IDV(18)",
+      "IDV(19)",
+      "IDV(20)",
+      "IDV(4)",
+      "IDV(5)",
+      "IDV(6)",
+      "IDV(7)",
+      "IDV(8)",
+      "IDV(9)"
+    ]
+  },
+  {
+    "chunk_id": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf::p7",
+    "source_path": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf",
+    "source_title": "Downs_Vogel_1993_TE_original",
+    "source_type": "pdf",
+    "locator": "page 7",
+    "concepts": [
+      "process",
+      "monitoring",
+      "rag"
+    ],
+    "variables": [],
+    "fault_ids": [
+      "IDV(1)",
+      "IDV(12)",
+      "IDV(15)",
+      "IDV(4)",
+      "IDV(8)"
+    ]
+  },
+  {
+    "chunk_id": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf::p8",
+    "source_path": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf",
+    "source_title": "Downs_Vogel_1993_TE_original",
+    "source_type": "pdf",
+    "locator": "page 8",
+    "concepts": [
+      "process",
+      "simulation",
+      "monitoring"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf::p9",
+    "source_path": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf",
+    "source_title": "Downs_Vogel_1993_TE_original",
+    "source_type": "pdf",
+    "locator": "page 9",
+    "concepts": [
+      "simulation",
+      "monitoring",
+      "workflow"
+    ],
+    "variables": [
+      "XMEAS_41",
+      "XMV_12"
+    ],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf::p10",
+    "source_path": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf",
+    "source_title": "Downs_Vogel_1993_TE_original",
+    "source_type": "pdf",
+    "locator": "page 10",
+    "concepts": [
+      "process",
+      "simulation",
+      "monitoring",
+      "rag"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf::p11",
+    "source_path": "01_core_TE_papers/TE Benchmark/Downs_Vogel_1993_TE_original.pdf",
+    "source_title": "Downs_Vogel_1993_TE_original",
+    "source_type": "pdf",
+    "locator": "page 11",
+    "concepts": [
+      "process",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "00_README.md::s1",
+    "source_path": "00_README.md",
+    "source_title": "00 Readme",
+    "source_type": "markdown",
+    "locator": "section 1. Package purpose",
+    "concepts": [
+      "process",
+      "monitoring",
+      "diagnosis",
+      "rag",
+      "knowledge_graph",
+      "llm",
+      "operator_support",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "00_README.md::s2",
+    "source_path": "00_README.md",
+    "source_title": "00 Readme",
+    "source_type": "markdown",
+    "locator": "section 2. Recommended common project architecture",
+    "concepts": [
+      "dataset",
+      "monitoring",
+      "deep_learning",
+      "rag",
+      "knowledge_graph",
+      "llm",
+      "operator_support",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "00_README.md::s3",
+    "source_path": "00_README.md",
+    "source_title": "00 Readme",
+    "source_type": "markdown",
+    "locator": "section 01_core_TE_papers",
+    "concepts": [
+      "simulation",
+      "rag",
+      "knowledge_graph",
+      "operator_support"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "00_README.md::s4",
+    "source_path": "00_README.md",
+    "source_title": "00 Readme",
+    "source_type": "markdown",
+    "locator": "section 02_reading_guides",
+    "concepts": [
+      "dataset",
+      "monitoring",
+      "llm"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "00_README.md::s5",
+    "source_path": "00_README.md",
+    "source_title": "00 Readme",
+    "source_type": "markdown",
+    "locator": "section 03_course_projects",
+    "concepts": [
+      "monitoring",
+      "diagnosis",
+      "rag"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "00_README.md::s6",
+    "source_path": "00_README.md",
+    "source_title": "00 Readme",
+    "source_type": "markdown",
+    "locator": "section 04_RAG_KG_materials",
+    "concepts": [
+      "monitoring",
+      "rag",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "00_README.md::s7",
+    "source_path": "00_README.md",
+    "source_title": "00 Readme",
+    "source_type": "markdown",
+    "locator": "section 05_templates",
+    "concepts": [
+      "monitoring",
+      "rag",
+      "llm",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "00_README.md::s8",
+    "source_path": "00_README.md",
+    "source_title": "00 Readme",
+    "source_type": "markdown",
+    "locator": "section 06_datasets_and_code",
+    "concepts": [
+      "simulation",
+      "dataset"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "00_README.md::s9",
+    "source_path": "00_README.md",
+    "source_title": "00 Readme",
+    "source_type": "markdown",
+    "locator": "section 4. Recommended organization",
+    "concepts": [
+      "dataset",
+      "monitoring",
+      "diagnosis",
+      "deep_learning",
+      "rag",
+      "operator_support"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "00_README.md::s10",
+    "source_path": "00_README.md",
+    "source_title": "00 Readme",
+    "source_type": "markdown",
+    "locator": "section 5. Best project for attracting students",
+    "concepts": [
+      "monitoring",
+      "rag",
+      "knowledge_graph",
+      "llm",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "02_reading_guides/reading_map.md::s1",
+    "source_path": "02_reading_guides/reading_map.md",
+    "source_title": "Reading Map",
+    "source_type": "markdown",
+    "locator": "section Tier A — Must read: understand the benchmark",
+    "concepts": [
+      "process",
+      "simulation",
+      "dataset",
+      "operator_support",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "02_reading_guides/reading_map.md::s2",
+    "source_path": "02_reading_guides/reading_map.md",
+    "source_title": "Reading Map",
+    "source_type": "markdown",
+    "locator": "section Tier B — Classical process monitoring baseline",
+    "concepts": [
+      "process",
+      "monitoring",
+      "diagnosis",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "02_reading_guides/reading_map.md::s3",
+    "source_path": "02_reading_guides/reading_map.md",
+    "source_title": "Reading Map",
+    "source_type": "markdown",
+    "locator": "section Tier C — Deep temporal and graph monitoring",
+    "concepts": [
+      "process",
+      "dataset",
+      "monitoring",
+      "diagnosis",
+      "deep_learning",
+      "knowledge_graph"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "02_reading_guides/reading_map.md::s4",
+    "source_path": "02_reading_guides/reading_map.md",
+    "source_title": "Reading Map",
+    "source_type": "markdown",
+    "locator": "section Tier D — Knowledge graph / RAG / LLM for process diagnosis",
+    "concepts": [
+      "monitoring",
+      "diagnosis",
+      "rag",
+      "knowledge_graph",
+      "llm",
+      "safety",
+      "operator_support",
+      "workflow",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "02_reading_guides/reading_map.md::s5",
+    "source_path": "02_reading_guides/reading_map.md",
+    "source_title": "Reading Map",
+    "source_type": "markdown",
+    "locator": "section Suggested minimum reading by project type",
+    "concepts": [
+      "monitoring",
+      "rag"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "02_reading_guides/te_notes.md::s1",
+    "source_path": "02_reading_guides/te_notes.md",
+    "source_title": "Te Notes",
+    "source_type": "markdown",
+    "locator": "section Why TE is a strong course benchmark",
+    "concepts": [
+      "process",
+      "monitoring",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "02_reading_guides/te_notes.md::s2",
+    "source_path": "02_reading_guides/te_notes.md",
+    "source_title": "Te Notes",
+    "source_type": "markdown",
+    "locator": "section Core process units",
+    "concepts": [
+      "process",
+      "dataset"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "02_reading_guides/te_notes.md::s3",
+    "source_path": "02_reading_guides/te_notes.md",
+    "source_title": "Te Notes",
+    "source_type": "markdown",
+    "locator": "section Level 1: Monitoring",
+    "concepts": [
+      "monitoring"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "02_reading_guides/te_notes.md::s4",
+    "source_path": "02_reading_guides/te_notes.md",
+    "source_title": "Te Notes",
+    "source_type": "markdown",
+    "locator": "section Level 2: Diagnosis",
+    "concepts": [
+      "diagnosis"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "02_reading_guides/te_notes.md::s5",
+    "source_path": "02_reading_guides/te_notes.md",
+    "source_title": "Te Notes",
+    "source_type": "markdown",
+    "locator": "section Level 3: Evidence-grounded assistance",
+    "concepts": [
+      "llm"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "02_reading_guides/te_notes.md::s6",
+    "source_path": "02_reading_guides/te_notes.md",
+    "source_title": "Te Notes",
+    "source_type": "markdown",
+    "locator": "section Recommended fault subset for the first course iteration",
+    "concepts": [
+      "process",
+      "diagnosis"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "03_course_projects/project_1_pca_monitoring.md::s1",
+    "source_path": "03_course_projects/project_1_pca_monitoring.md",
+    "source_title": "Project 1 Pca Monitoring",
+    "source_type": "markdown",
+    "locator": "section Question",
+    "concepts": [
+      "monitoring"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "03_course_projects/project_1_pca_monitoring.md::s2",
+    "source_path": "03_course_projects/project_1_pca_monitoring.md",
+    "source_title": "Project 1 Pca Monitoring",
+    "source_type": "markdown",
+    "locator": "section Minimum implementation",
+    "concepts": [
+      "monitoring",
+      "safety"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "03_course_projects/project_1_pca_monitoring.md::s3",
+    "source_path": "03_course_projects/project_1_pca_monitoring.md",
+    "source_title": "Project 1 Pca Monitoring",
+    "source_type": "markdown",
+    "locator": "section Required metrics",
+    "concepts": [
+      "rag",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "03_course_projects/project_1_pca_monitoring.md::s4",
+    "source_path": "03_course_projects/project_1_pca_monitoring.md",
+    "source_title": "Project 1 Pca Monitoring",
+    "source_type": "markdown",
+    "locator": "section Research extensions",
+    "concepts": [
+      "monitoring"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "03_course_projects/project_1_pca_monitoring.md::s5",
+    "source_path": "03_course_projects/project_1_pca_monitoring.md",
+    "source_title": "Project 1 Pca Monitoring",
+    "source_type": "markdown",
+    "locator": "section Deliverable demonstration",
+    "concepts": [],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "03_course_projects/project_2_deep_monitoring.md::s1",
+    "source_path": "03_course_projects/project_2_deep_monitoring.md",
+    "source_title": "Project 2 Deep Monitoring",
+    "source_type": "markdown",
+    "locator": "section Question",
+    "concepts": [
+      "monitoring"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "03_course_projects/project_2_deep_monitoring.md::s2",
+    "source_path": "03_course_projects/project_2_deep_monitoring.md",
+    "source_title": "Project 2 Deep Monitoring",
+    "source_type": "markdown",
+    "locator": "section Baselines",
+    "concepts": [
+      "monitoring",
+      "deep_learning"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "03_course_projects/project_2_deep_monitoring.md::s3",
+    "source_path": "03_course_projects/project_2_deep_monitoring.md",
+    "source_title": "Project 2 Deep Monitoring",
+    "source_type": "markdown",
+    "locator": "section Candidate models",
+    "concepts": [
+      "deep_learning",
+      "knowledge_graph"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "03_course_projects/project_2_deep_monitoring.md::s4",
+    "source_path": "03_course_projects/project_2_deep_monitoring.md",
+    "source_title": "Project 2 Deep Monitoring",
+    "source_type": "markdown",
+    "locator": "section Recommended formulation",
+    "concepts": [
+      "monitoring",
+      "diagnosis"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "03_course_projects/project_2_deep_monitoring.md::s5",
+    "source_path": "03_course_projects/project_2_deep_monitoring.md",
+    "source_title": "Project 2 Deep Monitoring",
+    "source_type": "markdown",
+    "locator": "section Evaluation",
+    "concepts": [
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "03_course_projects/project_2_deep_monitoring.md::s6",
+    "source_path": "03_course_projects/project_2_deep_monitoring.md",
+    "source_title": "Project 2 Deep Monitoring",
+    "source_type": "markdown",
+    "locator": "section Research extension",
+    "concepts": [
+      "knowledge_graph"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "03_course_projects/project_3_monitoring_plus_rag.md::s1",
+    "source_path": "03_course_projects/project_3_monitoring_plus_rag.md",
+    "source_title": "Project 3 Monitoring Plus Rag",
+    "source_type": "markdown",
+    "locator": "section Project idea",
+    "concepts": [
+      "monitoring",
+      "rag"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "03_course_projects/project_3_monitoring_plus_rag.md::s2",
+    "source_path": "03_course_projects/project_3_monitoring_plus_rag.md",
+    "source_title": "Project 3 Monitoring Plus Rag",
+    "source_type": "markdown",
+    "locator": "section Key principle",
+    "concepts": [
+      "llm"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "03_course_projects/project_3_monitoring_plus_rag.md::s3",
+    "source_path": "03_course_projects/project_3_monitoring_plus_rag.md",
+    "source_title": "Project 3 Monitoring Plus Rag",
+    "source_type": "markdown",
+    "locator": "section Pipeline",
+    "concepts": [
+      "process",
+      "monitoring",
+      "llm",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "03_course_projects/project_3_monitoring_plus_rag.md::s4",
+    "source_path": "03_course_projects/project_3_monitoring_plus_rag.md",
+    "source_title": "Project 3 Monitoring Plus Rag",
+    "source_type": "markdown",
+    "locator": "section Minimum RAG corpus",
+    "concepts": [
+      "monitoring",
+      "rag"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "03_course_projects/project_3_monitoring_plus_rag.md::s7",
+    "source_path": "03_course_projects/project_3_monitoring_plus_rag.md",
+    "source_title": "Project 3 Monitoring Plus Rag",
+    "source_type": "markdown",
+    "locator": "section Retrieval",
+    "concepts": [
+      "rag",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "03_course_projects/project_3_monitoring_plus_rag.md::s8",
+    "source_path": "03_course_projects/project_3_monitoring_plus_rag.md",
+    "source_title": "Project 3 Monitoring Plus Rag",
+    "source_type": "markdown",
+    "locator": "section Answer",
+    "concepts": [
+      "diagnosis",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "03_course_projects/project_3_monitoring_plus_rag.md::s9",
+    "source_path": "03_course_projects/project_3_monitoring_plus_rag.md",
+    "source_title": "Project 3 Monitoring Plus Rag",
+    "source_type": "markdown",
+    "locator": "section Important ablation",
+    "concepts": [
+      "monitoring",
+      "rag",
+      "llm"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "04_RAG_KG_materials/example_fault_cases.md::s1",
+    "source_path": "04_RAG_KG_materials/example_fault_cases.md",
+    "source_title": "Example Fault Cases",
+    "source_type": "markdown",
+    "locator": "section Example TE Cases for Classroom Demonstrations",
+    "concepts": [
+      "simulation",
+      "dataset"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "04_RAG_KG_materials/example_fault_cases.md::s2",
+    "source_path": "04_RAG_KG_materials/example_fault_cases.md",
+    "source_title": "Example Fault Cases",
+    "source_type": "markdown",
+    "locator": "section Teaching purpose",
+    "concepts": [],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "04_RAG_KG_materials/example_fault_cases.md::s3",
+    "source_path": "04_RAG_KG_materials/example_fault_cases.md",
+    "source_title": "Example Fault Cases",
+    "source_type": "markdown",
+    "locator": "section Student tasks",
+    "concepts": [
+      "process"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "04_RAG_KG_materials/example_fault_cases.md::s4",
+    "source_path": "04_RAG_KG_materials/example_fault_cases.md",
+    "source_title": "Example Fault Cases",
+    "source_type": "markdown",
+    "locator": "section Teaching purpose",
+    "concepts": [
+      "process"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "04_RAG_KG_materials/example_fault_cases.md::s5",
+    "source_path": "04_RAG_KG_materials/example_fault_cases.md",
+    "source_title": "Example Fault Cases",
+    "source_type": "markdown",
+    "locator": "section Student tasks",
+    "concepts": [
+      "rag",
+      "knowledge_graph"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "04_RAG_KG_materials/example_fault_cases.md::s6",
+    "source_path": "04_RAG_KG_materials/example_fault_cases.md",
+    "source_title": "Example Fault Cases",
+    "source_type": "markdown",
+    "locator": "section Teaching purpose",
+    "concepts": [],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "04_RAG_KG_materials/example_fault_cases.md::s7",
+    "source_path": "04_RAG_KG_materials/example_fault_cases.md",
+    "source_title": "Example Fault Cases",
+    "source_type": "markdown",
+    "locator": "section Student tasks",
+    "concepts": [
+      "monitoring",
+      "knowledge_graph"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "04_RAG_KG_materials/example_fault_cases.md::s8",
+    "source_path": "04_RAG_KG_materials/example_fault_cases.md",
+    "source_title": "Example Fault Cases",
+    "source_type": "markdown",
+    "locator": "section Teaching purpose",
+    "concepts": [
+      "diagnosis"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "04_RAG_KG_materials/example_fault_cases.md::s9",
+    "source_path": "04_RAG_KG_materials/example_fault_cases.md",
+    "source_title": "Example Fault Cases",
+    "source_type": "markdown",
+    "locator": "section Student tasks",
+    "concepts": [
+      "monitoring"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "04_RAG_KG_materials/knowledge_base_design.md::s1",
+    "source_path": "04_RAG_KG_materials/knowledge_base_design.md",
+    "source_title": "Knowledge Base Design",
+    "source_type": "markdown",
+    "locator": "section Layer A — Process definition",
+    "concepts": [],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "04_RAG_KG_materials/knowledge_base_design.md::s2",
+    "source_path": "04_RAG_KG_materials/knowledge_base_design.md",
+    "source_title": "Knowledge Base Design",
+    "source_type": "markdown",
+    "locator": "section Layer B — Variable dictionary",
+    "concepts": [],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "04_RAG_KG_materials/knowledge_base_design.md::s3",
+    "source_path": "04_RAG_KG_materials/knowledge_base_design.md",
+    "source_title": "Knowledge Base Design",
+    "source_type": "markdown",
+    "locator": "section Layer C — Fault cards",
+    "concepts": [],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "04_RAG_KG_materials/knowledge_base_design.md::s4",
+    "source_path": "04_RAG_KG_materials/knowledge_base_design.md",
+    "source_title": "Knowledge Base Design",
+    "source_type": "markdown",
+    "locator": "section Layer D — Monitoring knowledge",
+    "concepts": [
+      "monitoring"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "04_RAG_KG_materials/knowledge_base_design.md::s5",
+    "source_path": "04_RAG_KG_materials/knowledge_base_design.md",
+    "source_title": "Knowledge Base Design",
+    "source_type": "markdown",
+    "locator": "section Layer E — Case evidence",
+    "concepts": [
+      "diagnosis",
+      "rag"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "04_RAG_KG_materials/knowledge_base_design.md::s6",
+    "source_path": "04_RAG_KG_materials/knowledge_base_design.md",
+    "source_title": "Knowledge Base Design",
+    "source_type": "markdown",
+    "locator": "section Chunking recommendation",
+    "concepts": [
+      "process"
+    ],
+    "variables": [
+      "XMEAS_9"
+    ],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "04_RAG_KG_materials/knowledge_base_design.md::s7",
+    "source_path": "04_RAG_KG_materials/knowledge_base_design.md",
+    "source_title": "Knowledge Base Design",
+    "source_type": "markdown",
+    "locator": "section Metadata",
+    "concepts": [
+      "monitoring"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "04_RAG_KG_materials/monitoring_to_rag_interface.md::s1",
+    "source_path": "04_RAG_KG_materials/monitoring_to_rag_interface.md",
+    "source_title": "Monitoring To Rag Interface",
+    "source_type": "markdown",
+    "locator": "section Do not use this as the primary query",
+    "concepts": [
+      "llm"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "04_RAG_KG_materials/monitoring_to_rag_interface.md::s2",
+    "source_path": "04_RAG_KG_materials/monitoring_to_rag_interface.md",
+    "source_title": "Monitoring To Rag Interface",
+    "source_type": "markdown",
+    "locator": "section Recommended event representation",
+    "concepts": [
+      "dataset",
+      "monitoring"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "04_RAG_KG_materials/monitoring_to_rag_interface.md::s3",
+    "source_path": "04_RAG_KG_materials/monitoring_to_rag_interface.md",
+    "source_title": "Monitoring To Rag Interface",
+    "source_type": "markdown",
+    "locator": "section Recommended retrieval query template",
+    "concepts": [
+      "rag"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "04_RAG_KG_materials/monitoring_to_rag_interface.md::s4",
+    "source_path": "04_RAG_KG_materials/monitoring_to_rag_interface.md",
+    "source_title": "Monitoring To Rag Interface",
+    "source_type": "markdown",
+    "locator": "section Why this is important",
+    "concepts": [
+      "monitoring",
+      "rag"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "05_templates/evaluation_protocol.md::s1",
+    "source_path": "05_templates/evaluation_protocol.md",
+    "source_title": "Evaluation Protocol",
+    "source_type": "markdown",
+    "locator": "section A. Monitoring performance",
+    "concepts": [
+      "monitoring",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "05_templates/evaluation_protocol.md::s2",
+    "source_path": "05_templates/evaluation_protocol.md",
+    "source_title": "Evaluation Protocol",
+    "source_type": "markdown",
+    "locator": "section B. Fault diagnosis / root-cause performance",
+    "concepts": [
+      "diagnosis",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "05_templates/evaluation_protocol.md::s3",
+    "source_path": "05_templates/evaluation_protocol.md",
+    "source_title": "Evaluation Protocol",
+    "source_type": "markdown",
+    "locator": "section C. Retrieval performance",
+    "concepts": [
+      "rag",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "05_templates/evaluation_protocol.md::s4",
+    "source_path": "05_templates/evaluation_protocol.md",
+    "source_title": "Evaluation Protocol",
+    "source_type": "markdown",
+    "locator": "section D. LLM/RAG report quality",
+    "concepts": [
+      "diagnosis",
+      "rag",
+      "llm"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "05_templates/evaluation_protocol.md::s5",
+    "source_path": "05_templates/evaluation_protocol.md",
+    "source_title": "Evaluation Protocol",
+    "source_type": "markdown",
+    "locator": "section E. Required ablations for RAG projects",
+    "concepts": [
+      "monitoring",
+      "rag",
+      "llm"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "05_templates/evaluation_protocol.md::s6",
+    "source_path": "05_templates/evaluation_protocol.md",
+    "source_title": "Evaluation Protocol",
+    "source_type": "markdown",
+    "locator": "section F. Experimental reproducibility",
+    "concepts": [
+      "simulation",
+      "dataset",
+      "rag",
+      "llm",
+      "safety"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "05_templates/project_report_template.md::s1",
+    "source_path": "05_templates/project_report_template.md",
+    "source_title": "Project Report Template",
+    "source_type": "markdown",
+    "locator": "section Suggested Final Report Structure",
+    "concepts": [
+      "dataset",
+      "monitoring",
+      "diagnosis",
+      "rag",
+      "llm"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "06_datasets_and_code/datasets_and_repositories.md::s1",
+    "source_path": "06_datasets_and_code/datasets_and_repositories.md",
+    "source_title": "Datasets And Repositories",
+    "source_type": "markdown",
+    "locator": "section 1. Original / classic Braatz data and simulator",
+    "concepts": [
+      "process",
+      "simulation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "06_datasets_and_code/datasets_and_repositories.md::s2",
+    "source_path": "06_datasets_and_code/datasets_and_repositories.md",
+    "source_title": "Datasets And Repositories",
+    "source_type": "markdown",
+    "locator": "section 2. Modern Python interface / simulator",
+    "concepts": [
+      "process",
+      "simulation",
+      "workflow"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "06_datasets_and_code/datasets_and_repositories.md::s3",
+    "source_path": "06_datasets_and_code/datasets_and_repositories.md",
+    "source_title": "Datasets And Repositories",
+    "source_type": "markdown",
+    "locator": "section 3. Additional TE anomaly-detection dataset",
+    "concepts": [
+      "simulation",
+      "dataset",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "06_datasets_and_code/datasets_and_repositories.md::s4",
+    "source_path": "06_datasets_and_code/datasets_and_repositories.md",
+    "source_title": "Datasets And Repositories",
+    "source_type": "markdown",
+    "locator": "section 4. Extended multi-mode dataset",
+    "concepts": [
+      "dataset"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "06_datasets_and_code/datasets_and_repositories.md::s5",
+    "source_path": "06_datasets_and_code/datasets_and_repositories.md",
+    "source_title": "Datasets And Repositories",
+    "source_type": "markdown",
+    "locator": "section 5. Easy-to-use course dataset repository",
+    "concepts": [
+      "simulation",
+      "dataset"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "06_datasets_and_code/datasets_and_repositories.md::s6",
+    "source_path": "06_datasets_and_code/datasets_and_repositories.md",
+    "source_title": "Datasets And Repositories",
+    "source_type": "markdown",
+    "locator": "section 6. Benchmarking framework",
+    "concepts": [
+      "dataset",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "06_datasets_and_code/datasets_and_repositories.md::s7",
+    "source_path": "06_datasets_and_code/datasets_and_repositories.md",
+    "source_title": "Datasets And Repositories",
+    "source_type": "markdown",
+    "locator": "section 7. Deep-learning example repository",
+    "concepts": [],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "06_datasets_and_code/datasets_and_repositories.md::s8",
+    "source_path": "06_datasets_and_code/datasets_and_repositories.md",
+    "source_title": "Datasets And Repositories",
+    "source_type": "markdown",
+    "locator": "section 8. Recent benchmarking notebooks",
+    "concepts": [
+      "dataset",
+      "deep_learning",
+      "evaluation"
+    ],
+    "variables": [],
+    "fault_ids": []
+  },
+  {
+    "chunk_id": "06_datasets_and_code/datasets_and_repositories.md::s9",
+    "source_path": "06_datasets_and_code/datasets_and_repositories.md",
+    "source_title": "Datasets And Repositories",
+    "source_type": "markdown",
+    "locator": "section 9. Knowledge-graph example",
+    "concepts": [
+      "monitoring",
+      "rag",
+      "knowledge_graph",
+      "operator_support"
+    ],
+    "variables": [],
+    "fault_ids": []
+  }
+]

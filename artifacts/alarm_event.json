@@ -1,0 +1,80 @@
+{
+  "process": "Tennessee Eastman Process",
+  "dataset_version": "pca_demo_EN notebook, 23 November 2026 execution",
+  "operating_mode": "Mode 1",
+  "alarm_time": "test sample 161",
+  "monitoring_model": "PCA with Hotelling T2 and Q/SPE",
+  "alarm_score": {
+    "combined_detection_rate": 0.9988,
+    "false_alarm_rate": 0.025,
+    "t2_threshold": 70.825,
+    "q_threshold": 12.2581,
+    "peak_q_sample": 665,
+    "peak_q": 55.22
+  },
+  "alarm_threshold": {
+    "t2": 70.825,
+    "q": 12.2581
+  },
+  "window": {
+    "start": "test sample 161",
+    "end": "test sample 665",
+    "reason": "onset through peak-Q contribution sample"
+  },
+  "top_abnormal_variables": [
+    {
+      "variable_id": "XMV_10",
+      "name": "Reactor cooling-water flow",
+      "score": 22.304,
+      "direction": "increase",
+      "estimated_change_time": "immediate control response"
+    },
+    {
+      "variable_id": "XMEAS_9",
+      "name": "Reactor temperature",
+      "score": 22.058,
+      "direction": "small change under control",
+      "estimated_change_time": "immediate process response"
+    },
+    {
+      "variable_id": "XMEAS_33",
+      "name": "Purge gas analysis component E",
+      "score": 1.274,
+      "direction": "increase",
+      "estimated_change_time": "downstream response"
+    },
+    {
+      "variable_id": "XMEAS_4",
+      "name": "Reactor feed flow",
+      "score": 0.967,
+      "direction": "change",
+      "estimated_change_time": "feed-side interaction"
+    },
+    {
+      "variable_id": "XMEAS_25",
+      "name": "Product separator temperature",
+      "score": 0.852,
+      "direction": "change",
+      "estimated_change_time": "separation-side response"
+    }
+  ],
+  "control_actions": [
+    {
+      "variable_id": "XMV_10",
+      "description": "Reactor cooling-water flow rises while reactor temperature remains near setpoint",
+      "direction": "increase"
+    }
+  ],
+  "candidate_units": [
+    "Reactor cooling-water loop",
+    "Reactor"
+  ],
+  "candidate_faults_from_monitoring": [
+    "Reactor cooling-water inlet temperature step"
+  ],
+  "monitoring_context": {
+    "detection_delay_samples": 1,
+    "first_alarm_sample": 161,
+    "known_evaluation_label": "IDV(4)"
+  }
+}
